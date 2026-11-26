@@ -3,7 +3,7 @@ import random
 num = random.randint(0,100)
 
 while True:
-    guess = int(input("Guess the number!"))
+    guess = int(input("Guess the number! : "))
     if guess == num:
         print("Bang on!")
         break
