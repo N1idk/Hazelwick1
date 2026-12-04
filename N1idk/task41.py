@@ -6,4 +6,4 @@ while True:
     if total >= 100:
         break
 
-print(total) 
+print(total)

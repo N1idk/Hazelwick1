@@ -16,4 +16,3 @@ while score < 10:
     score += 1
 else:
     print(f"You lose,you have used all your attempts. The number was... {number}!")
-
