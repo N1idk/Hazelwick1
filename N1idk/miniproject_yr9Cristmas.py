@@ -16,11 +16,14 @@ for char in password:
     elif not char.isalnum():
         symbols = symbols + 1
 
-if len(password) < 8:
+if len(password) < 8 or capitals == 0 or numbers == 0:
     strength = "Weak"
-    print("Add a minimum of 1 capital,a number and make it has 8 charecters to have a medium level password.")
-elif capitals == 1 or numbers == 1:
+    print(f"{strength}, Add a minimum of 1 capital, a number and make it has 8 characters to have a medium level password.")
+elif capitals >= 1 and numbers >= 1:
     strength = "Medium"
-    print("Add a symbol to make your password strong level.")
-elif symbols == 1:
+    print(f"{strength}, Add a symbol to make your password strong level.")
+elif symbols >= 1:
     strength = "Strong"
+    print(f"Congrats your password's strength is now {strength}!")
+
+#end
